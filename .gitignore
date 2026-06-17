@@ -1,0 +1,11 @@
+# Launcher builds are published as GitHub Release assets, not committed.
+assets/*.exe
+assets/*.msi
+assets/*.zip
+
+# Local QA/browser artifacts.
+qa/
+
+# OS/editor noise.
+Thumbs.db
+.DS_Store
